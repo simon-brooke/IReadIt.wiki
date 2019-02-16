@@ -2,7 +2,9 @@ Welcome to the IReadIt wiki!
 
 # Overview: major components
 
-## A web service to automatically run [Tesseract](https://github.com/tesseract-ocr/tesseract) on a URL. Implementations already exist:
+## A web service to automatically run [Tesseract](https://github.com/tesseract-ocr/tesseract) on a URL.
+
+Implementations already exist:
 
 1. [tesseract-web-service](https://github.com/guitarmind/tesseract-web-service)
 2. [tesseract-web](https://github.com/jaytaylor/tesseract-web)
