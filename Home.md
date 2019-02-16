@@ -7,9 +7,9 @@ Welcome to the IReadIt wiki!
 Implementations already exist:
 
 1. [tesseract-web-service](https://github.com/guitarmind/tesseract-web-service)
-2. [tesseract-web](https://github.com/jaytaylor/tesseract-web)
+2. [tesseract-web](https://github.com/jaytaylor/tesseract-web) - this one works sustantially better, in my experience.
 
-If neither of these proves suitable, writing a custom one wouldn't be hard.
+Both require Twitter image URLs to be URL-encoded, probably because Twitter uses query parts within image URLs.
 
 ## A cache, to prevent overloading the Tesseract web service
 
